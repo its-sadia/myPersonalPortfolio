@@ -118,3 +118,84 @@ body {
         display: block;
     }
 }
+
+/* Main starts here */
+.my-self{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: var(--text);
+    height: 500px;
+    line-height: 1.5;
+}
+
+.intro{
+    width: 30vw;
+}
+
+#extraLarge {
+    color: var(--primary);
+    font-size: 5em;
+    letter-spacing: -3px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.profile-pic img{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+}
+
+.my-self a{
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.my-self p{
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+#primary-btn,
+#secondary-btn{
+    padding: 10px 15px 10px 15px;
+    border-radius: 25px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#primary-btn{
+    background: linear-gradient(90deg, var(--primary) 100%, var(--pink) 0%);
+    box-shadow: 0 0 20px #9b4dff;
+    transition: 0.3s ;
+}
+
+.my-self button:hover{
+    transform: translateY(-3px);
+}
+
+#secondary-btn{
+    background-color: var(--bg);
+    border-color: var(--primary);
+}
+
+.profile-pic{
+    display: flex;
+}
+
+#quote{
+    transform: rotate(-15deg);
+    font-size: 18px;
+    position: relative;
+    top: 230px;
+    left: -80px;
+    z-index: 100;
+    color: var(--text);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.intro span{
+    color: var(--pink);
+}
