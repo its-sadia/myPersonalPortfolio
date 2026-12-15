@@ -106,37 +106,14 @@ body {
     display: none;
 }
 
-/* Header Tab View */
-@media(min-width: 651px) and (max-width: 850px) {
-    .nav-links {
-        gap: 10px;
-    }
-}
-
-/* Header Phone View */
-@media(max-width: 650px) {
-    .nav-links {
-        display: none;
-        flex-direction: column;
-    }
-
-    .site-header {
-        min-height: 62px;
-    }
-
-    .menu-btn {
-        display: block;
-    }
-}
-
 /* Home Section */
 .my-self{
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-around;
     margin-top: 5vh;
     padding: 0 5%;
-    gap: 40px;
+    /* gap: px; */
 }
 
 .intro{
@@ -174,6 +151,7 @@ body {
     color: var(--text);
     font-weight: 800;
     font-size: 15px;
+    display: inline-flex;
 }
 
 .intro .btn{
@@ -200,14 +178,19 @@ body {
     border: 1.5px solid var(--primary);
 }
 
+.hero-btns{
+    display: flex;
+    gap: 10px;
+}
+
 /* Profile Picture */
 .profile-pic{
     position: relative;
-    width: 300px;
+    width: 350px;
 }
 
 .profile-pic img{
-    height: 300px;
+    aspect-ratio: 1/1;
     width: 100%;
     border-radius: 50%;
     object-fit: cover;
@@ -223,4 +206,100 @@ body {
     z-index: 1;
     color: var(--text);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Tab View */
+@media(max-width: 850px){
+    .nav-links {
+        gap: 10px;
+    }
+
+    .intro{
+        max-width: 350px;
+    }
+
+    .profile-pic{
+        width: 350px;
+    }
+
+    .profile-pic img{
+        height: 350px;
+        width: 100%;
+        border-radius: 50%;
+    }
+
+    .profile-pic p{
+        font-size: 17px;
+    }
+}
+
+/* Phone View */
+@media(max-width: 550px){
+    .nav-links {
+        display: none;
+        flex-direction: column;
+    }
+
+    .site-header {
+        min-height: 62px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .my-self{
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .intro{
+        max-width: 100%;
+    }
+
+    .profile-pic{
+        width: 250px;
+    }
+
+    .profile-pic img{
+        aspect-ratio: 1/1;
+        /* height: 250px; */
+        width: 100%;
+    }
+
+    .profile-pic p{
+        font-size: 16px;
+    }
+
+    .hero-btns{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media(max-width: 400px){
+    .site-header {
+        min-height: 57px;
+    }
+
+    .profile-pic{
+        width: 200px;
+    }
+
+    .profile-pic img{
+        aspect-ratio: 1/1;
+        /* height: 200px; */
+        width: 100%;
+    }
+
+    .profile-pic p{
+        font-size: 15px;
+    }
+
+    .hero-btns{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 }
