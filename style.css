@@ -197,13 +197,12 @@ body {
 }
 
 /* Quote */
-.profile-pic p{
+.profile-pic blockquote{
     transform: rotate(-12deg);
     font-size: 18px;
     position: absolute;
     bottom: 20px;
     right: 0px;
-    z-index: 1;
     color: var(--text);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
