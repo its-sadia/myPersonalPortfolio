@@ -10,11 +10,14 @@
 </head>
 
 <body>
+    <!-- Navigation Bar -->
     <header class="site-header">
+        <!-- Logo & Name -->
         <div class="logo">
             <span class="logo-mark">SK</span>
             <span class="logo-name">Sadia Khan</span>
         </div>
+        <!-- Nav links -->
         <nav aria-label="Main navigation">
             <ul class="nav-links">
                 <li><a class="active" href="#home">Home</a></li>
@@ -24,6 +27,7 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
+        <!-- Theme buttons -->
         <div class="nav-actions">
             <button class="theme-btn" type="button" aria-label="Toggle theme">
                 <i class="ri-sun-line"></i>
@@ -32,26 +36,66 @@
         </div>
     </header>
 
+    <!-- Home section -->
     <main>
-        <section class="my-self" id="home">
-            <div class="intro">
+        <section class="my-self-sec" id="home">
+            <!-- Short Introduction -->
+            <div class="my-self">
                 <span class="hello">HELLO, I'M 👋 </span>
                 <hgroup>
                     <h1 id="my-name">Sadia Khan</h1>
                     <p class="role">Computer Science Student &amp; Web Developer</p>
                     <p>I love building beautiful and responsive websites and exploring new technologies.</p>
                 </hgroup>
+                <!-- See projects and resume -->
                 <div class="hero-btns">
-                    <a class="btn primary-btn" href="#projects">View My Projects <i
-                            class="ri-arrow-right-long-fill" aria-hidden="true"></i></a>
-                    <a class="btn secondary-btn" target="_blank" href="Sadia Khan - Resume.pdf">Download CV <i
+                    <a class="btn primary-btn" href="#projects">View My Projects <i class="ri-arrow-right-long-fill"
+                            aria-hidden="true"></i></a>
+                    <a class="btn btn-outline" target="_blank" href="Sadia Khan - Resume.pdf">Download CV <i
                             class="ri-arrow-down-long-fill" aria-hidden="true" rel="noopener norefferer"></i></a>
                 </div>
             </div>
+            <!-- Profile Picture -->
             <div class="profile-pic">
                 <img src="profilePic.jpeg" alt="Sadia Khan">
-                <blockquote><p>Dream · Code · Achieve</p></blockquote>
+                <blockquote>
+                    <p>Dream · Code · Achieve</p>
+                </blockquote>
             </div>
+        </section>
+
+        <!-- About section -->
+        <section class="my-self-sec" id="about">
+            <!-- Code Box -->
+            <div class="outer-card">
+                <div class="inner-card">
+                    <pre>const developer = {
+        name: 'Sadia',
+        passion: 'Web Dev',
+        learning: 'JavaScript'
+        };
+console.log(developer);</pre>
+                </div>
+            </div>
+
+            <section class="my-self About hero-btns">
+                <!-- About Myself -->
+                <hgroup>
+                    <h1>About Me</h1>
+                    <p>Hi! I'm Sadia Khan, a passionate Computer Science student who loves coding, learning new skills
+                        and turning ideas into reality. I'm currently focused on front-end development and also
+                        exploring Data Structures & Algorithms.</p>
+                </hgroup>
+                <!-- Pills -->
+                <div class="pills">
+                    <span class="pill">🎓 CS Student</span>
+                    <span class="pill">📍 Pakistan</span>
+                    <span class="pill">💜 Tech Enthusiast</span>
+                </div>
+                <!-- Contact me -->
+                <a class="btn btn-outline" href="#contact">Let's connect <i class="ri-arrow-right-long-fill"
+                        aria-hidden="true"></i></a>
+            </section>
         </section>
     </main>
 

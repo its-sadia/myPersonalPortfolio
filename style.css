@@ -23,7 +23,21 @@ html{
 
 body {
     font-family: Arial, sans-serif;
-    background-color: var(--bg);
+    background: 
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(120, 70, 200, 0.25),
+            transparent 35%
+        ), 
+        radial-gradient(
+            circle at 85% 75%,
+            rgba(70, 80, 180, 0.20),
+            transparent 35%
+        ),
+        #090714;
+
+    color: var(--text);
+    min-height: 100vh;
 }
 
 /* Header */
@@ -107,16 +121,16 @@ body {
 }
 
 /* Home Section */
-.my-self{
+.my-self-sec{
     display: flex;
     align-items: center;
-    justify-content: space-around;
-    margin-top: 5vh;
+    justify-content: center;
+    margin-top: 8vh;
     padding: 0 5%;
-    /* gap: px; */
+    gap: 70px;
 }
 
-.intro{
+.my-self{
     max-width: 500px;
     line-height: 1.5;
 }
@@ -133,20 +147,20 @@ body {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.intro .role{
+.my-self .role{
     color: var(--text);
     margin-bottom: 15px;
     font-size: 1.5em;
     font-weight: 600;
 }
 
-.intro p{
+.my-self p{
     color: var(--muted);
     margin-bottom: 30px;
 }
 
 /* View projects and CV btns */
-.intro a{
+.hero-btns a{
     text-decoration: none;
     color: var(--text);
     font-weight: 800;
@@ -154,7 +168,7 @@ body {
     display: inline-flex;
 }
 
-.intro .btn{
+.hero-btns .btn{
     padding: 10px 15px;
     border-radius: 25px;
     margin-right: 10px;
@@ -162,7 +176,7 @@ body {
     transition: 0.3s ;
 }
 
-.intro a:hover{
+.hero-btns a:hover{
     transform: translateY(-3px);
 }
 
@@ -173,14 +187,9 @@ body {
 }
 
 /* Download CV */
-.secondary-btn{
+.btn-outline{
     background-color: var(--bg);
     border: 1.5px solid var(--primary);
-}
-
-.hero-btns{
-    display: flex;
-    gap: 10px;
 }
 
 /* Profile Picture */
@@ -207,13 +216,89 @@ body {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
+#about{
+    margin-top: 15vh;
+}
+
+.outer-card{
+    color: var(--text);
+    border-radius: 25px;
+    padding: 25px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(170, 140, 255, 0.7);
+    background: 
+        linear-gradient(
+            135deg,
+            rgba(120, 90, 200, 0.45),
+            rgba(25, 20, 55, 0.85)
+        );
+}
+
+.outer-card::before{
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    right: -60px;
+    bottom: -90px;
+    border-radius: 50%;
+    background:
+        radial-gradient(
+            circle,
+            rgba(140, 100, 255, 0.5),
+            transparent 80%
+        );
+}
+
+.inner-card{
+    border-radius: 15px;
+    transform: rotate(-4deg);
+    position: relative;
+    background: rgba(5, 5, 20, 0.85);
+    border: 1px solid rgba(150, 130, 255, 0.4);
+    padding: 20px;
+    color: var(--text);
+}
+
+.inner-card pre{
+    font-size: 15px;
+    transform: rotate(-3deg);
+    margin: 10px;
+    text-align: left;
+    line-height: 1.8;
+}
+
+.About h1{
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    color: var(--primary);
+}
+
+.About p{
+    margin-bottom: 10px;
+}
+
+.pills{
+    display: flex;
+    gap: 10px;
+    margin: 0 0 10px;
+}
+
+.pill{
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 17px;
+    color: var(--muted);
+    border: 1px solid var(--border);
+}
+
 /* Tab View */
 @media(max-width: 850px){
     .nav-links {
         gap: 10px;
     }
 
-    .intro{
+    .my-self{
         max-width: 350px;
     }
 
@@ -230,10 +315,18 @@ body {
     .profile-pic p{
         font-size: 17px;
     }
+
+    .inner-card pre{
+        font-size: 13px;
+    }
+
+    .pill{
+        font-size: 13px;
+    }
 }
 
 /* Phone View */
-@media(max-width: 550px){
+@media(max-width: 650px){
     .nav-links {
         display: none;
         flex-direction: column;
@@ -247,11 +340,15 @@ body {
         display: block;
     }
 
-    .my-self{
+    .my-self-sec{
         flex-direction: column-reverse;
         justify-content: center;
         text-align: center;
         gap: 30px;
+    }
+
+    #about{
+        flex-direction: column;
     }
 
     .intro{
@@ -263,8 +360,7 @@ body {
     }
 
     .profile-pic img{
-        aspect-ratio: 1/1;
-        /* height: 250px; */
+        height: 250px;
         width: 100%;
     }
 
@@ -288,8 +384,7 @@ body {
     }
 
     .profile-pic img{
-        aspect-ratio: 1/1;
-        /* height: 200px; */
+        height: 200px;
         width: 100%;
     }
 
@@ -302,3 +397,16 @@ body {
         justify-content: center;
     }
 }
+
+@media(max-width: 360px){
+    .pill{
+        font-size: 12px;
+    }
+    .About p{
+        font-size: 14px;
+    }
+    .hero-btns .btn{
+        margin-bottom: 10px;
+    }
+}
+
