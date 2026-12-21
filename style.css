@@ -21,6 +21,7 @@
     --code-purple: #d18aff;
     --code-blue: #7dd8ff;
     --code-green: #a8f0bd;
+    --icons-bg: rgba(23, 28, 58, .78);
 }
 
 html {
@@ -33,11 +34,9 @@ body {
     background:
         radial-gradient(circle at 20% 20%,
             rgba(120, 70, 200, 0.25),
-            /* rgba(180, 140, 255, 0.25), */
             transparent 35%),
         radial-gradient(circle at 85% 75%,
             rgba(70, 80, 180, 0.20),
-            /* rgba(100, 140, 255, 0.20), */
             transparent 35%),
         var(--body-bg);
 
@@ -186,12 +185,12 @@ body {
     transition: 0.3s;
 }
 
-.hero-btns a:hover{
+.hero-btns a:hover {
     transform: translateY(-3px);
 }
 
 /* View projects */
-.primary-btn{
+.primary-btn {
     background: linear-gradient(90deg, var(--pink), var(--primary));
     box-shadow: 0 0 20px var(--shadow);
 }
@@ -334,12 +333,12 @@ body {
 }
 
 /* Skills section */
-.skills{
+.skills {
     flex-wrap: wrap;
     text-align: center;
 }
 
-.skills h2{
+.skills h2 {
     min-width: 100%;
 }
 
@@ -347,13 +346,14 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
     gap: 15px;
 }
 
 .icons {
     height: 160px;
     width: 200px;
-    background: rgba(23, 28, 58, .78);
+    background: var(--icons-bg);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -362,7 +362,7 @@ body {
     border-radius: 15px;
     border: 1px solid var(--outer-card-border);
     transition: 0.2s;
-    box-shadow: 0 16px 45px rgba(95, 35, 190, .16);
+    box-shadow: 0 10px 10px var(--shadow);
 }
 
 .skill-icons svg {
@@ -370,23 +370,26 @@ body {
     width: 50px;
 }
 
-.skill-icons i{
+.skill-icons i {
     font-size: 45px;
 }
+
 .skill-icons h3 {
     color: var(--text);
     font-size: 15px;
 }
 
-.skill-icons p{
+.skill-icons p {
     font-size: 14px;
     color: var(--muted);
 }
-.skill-icons .icons:hover{
+
+.skill-icons .icons:hover {
     box-shadow: 0 0 20px var(--shadow);
     transform: translateY(-3px);
 }
-.ri-css3-fill{
+
+.ri-css3-fill {
     color: #1572b6;
 }
 
@@ -457,6 +460,10 @@ body {
     .pills {
         justify-content: center;
     }
+
+    .skills {
+        flex-direction: column;
+    }
 }
 
 /* 361-400 screen */
@@ -481,6 +488,11 @@ body {
         margin: 0;
         font-size: 12px;
     }
+
+    .icons {
+        height: 130px;
+        width: 150px;
+    }
 }
 
 /* 0-360 screen */
@@ -491,5 +503,19 @@ body {
 
     .about-text p {
         font-size: 14px;
+    }
+
+    .icons {
+        height: 150px;
+        width: 120px;
+    }
+
+    .icons i {
+        font-size: 40px;
+    }
+
+    .skill-icons svg {
+        height: 40px;
+        width: 40px;
     }
 }
