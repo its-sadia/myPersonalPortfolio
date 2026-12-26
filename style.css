@@ -332,12 +332,12 @@ body {
 }
 
 /* Skills section */
-.skill-sec {
+.skill-project-sec {
     padding: 60px 5%;
     text-align: center;
 }
 
-.skill-sec>p {
+.skill-project-sec>p {
     color: var(--muted);
 }
 
@@ -372,15 +372,57 @@ body {
     font-size: 15px;
 }
 
-.skills-grid p {
+.skills-grid p,
+.project-grid p {
     font-size: 14px;
     color: var(--muted);
 }
 
-.skill-card:hover {
+.skill-card:hover,
+.project-card:hover {
     box-shadow: 0 0 20px var(--shadow);
     transform: translateY(-3px);
 }
+
+/* Project section */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 300px));
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.project-card {
+    border-radius: 15px;
+    border: 1px solid var(--outer-card-border);
+    transition: 0.3s;
+    box-shadow: 0 3px 3px var(--shadow);
+}
+
+.project-art {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    font-size: 45px;
+    padding: 20px;
+    background:
+        radial-gradient(circle,
+            rgba(140, 100, 255, 0.5),
+            transparent 90%);
+}
+
+.project-body {
+    background: var(--skill-card-bg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: start;
+    padding: 12px 15px;
+    gap: 12px;
+}
+
 
 /* 701-850 screen */
 @media(max-width: 850px) {
